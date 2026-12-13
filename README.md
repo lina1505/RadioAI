@@ -157,3 +157,5 @@ Built together by the 5DS3 team at ESPRIT:
 **Lina Ben Abdallah**, Malak Zaalouni, Asma Gueza, Rania Belhassine, Eya Latiri, Eya Lajimi.
 
 **Data & models:** IU Chest X-ray collection (Open-i, Indiana University), TorchXRayVision PadChest weights, sentence-transformers MPNet, NCBI MedCPT. Only three demo images are included. The full dataset is not redistributed.
+
+🎥 **Demo:** [watch on LinkedIn](https://lnkd.in/p/ebUF9jbx)
