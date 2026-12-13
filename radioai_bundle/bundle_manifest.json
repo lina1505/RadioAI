@@ -1,0 +1,24 @@
+{
+  "schema_version": "radioai.n8n.bundle.v1",
+  "rag_method": "MPNet_MedCPT_4phrases_same50",
+  "retrieval_pipeline": "MPNet_sentence_top50__MedCPT_best_of_4__evidence_gate_3_15_top3",
+  "rag_agent_in_production": false,
+  "writer": "V3",
+  "verifier": "V3",
+  "groq_model": "openai/gpt-oss-20b",
+  "abstention_fix": "python_empty_abstention_contract_v1",
+  "backbone_file": "radioai_backbone_pc.pt",
+  "adopt_orient": true,
+  "source": "IU_XRAY_TRAIN_ONLY",
+  "clinical_validation": false,
+  "sha256": {
+    "radioai_core.py": "d2b3867ae7143a8307afbde241926b9ed693802594606d5d4ad72c3f9d5ad961",
+    "radioai_head.npz": "b3d5097f9cd2274085f1bb4d2b4012372a2d1155685298aecc364f9928caef1b",
+    "radioai_backbone_pc.pt": "d10a4d25be195f02e5fb7ca5e0045bfca65236f401bac00d931f032ada0953e4",
+    "radioai_view.npz": "a90fe64ca68b1d121b6d85bf9c049290d1ec66f8dcb5be634fed4e8ecb7a0a21",
+    "writer_v7_v3.txt": "164a29bd7294b9054c70c0cf00991bc336402e364c2f37c0193d6eb666085074",
+    "verifier_v7_v3.txt": "8c1ce38389ecbaae1cdaddb76fda193df961fd05d0eda32ed65719558971e5f3",
+    "radioai_orient.npz": "9ebc70fed9ed93b2c004ad4b6718c6980b58ac39566e1d3048008197d0fbd099",
+    "rag_by_query.json": "3993e0332a461134c27a8f1755981972941713200351e8be2cd31fb41fe08392"
+  }
+}

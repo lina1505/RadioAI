@@ -1,0 +1,159 @@
+{
+  "name": "RadioAI V7 — Radiographie → CNN/RAG → Writer/Verifier",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "radioai-v7",
+        "responseMode": "responseNode",
+        "options": {
+          "binaryPropertyName": "data"
+        }
+      },
+      "id": "f468a738-26ed-4c04-9900-d3e0294fc6ca",
+      "name": "1. Recevoir radiographie",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "radioai-v7",
+      "notes": "POST multipart/form-data; nom du champ image : file ; n8n binaire = data. Configurer une authentification du Webhook si exposé."
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/prepare",
+        "authentication": "none",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "file",
+              "inputDataFieldName": "data0"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 180000
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-RadioAI-Key",
+              "value": "REPLACE_WITH_YOUR_RADIOAI_API_KEY"
+            }
+          ]
+        }
+      },
+      "id": "4480435d-40d8-4327-8eeb-33929285331a",
+      "name": "2. CNN + RAG V7 (prepare)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ],
+      "notes": "En-tete X-RadioAI-Key configure directement dans cet export de demonstration. POST multipart/form-data, champ file = binaire data0. Pour deploiement externe : utiliser le coffre de credentials n8n."
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/agents",
+        "authentication": "none",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ case: $json.case, token: $json.token }) }}",
+        "options": {
+          "timeout": 180000
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-RadioAI-Key",
+              "value": "REPLACE_WITH_YOUR_RADIOAI_API_KEY"
+            }
+          ]
+        }
+      },
+      "id": "94e3fbee-5704-4392-a305-c85955626711",
+      "name": "3. Writer V3 + Verifier V3",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        512,
+        0
+      ],
+      "notes": "En-tete X-RadioAI-Key configure directement dans cet export de demonstration. API locale /agents: Writer V3 -> Validator Python -> Verifier V3, avec jeton signe entre /prepare et /agents."
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      },
+      "id": "da96f362-5857-4e2d-9977-74f8b05f8aad",
+      "name": "4. Retourner rapport + traces",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        768,
+        0
+      ],
+      "notes": "Le rapport est marqué research-only. Le statut APPROVED n'est pas une validation médicale."
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "1. Recevoir radiographie": {
+      "main": [
+        [
+          {
+            "node": "2. CNN + RAG V7 (prepare)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "2. CNN + RAG V7 (prepare)": {
+      "main": [
+        [
+          {
+            "node": "3. Writer V3 + Verifier V3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "3. Writer V3 + Verifier V3": {
+      "main": [
+        [
+          {
+            "node": "4. Retourner rapport + traces",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "b33c07f6-80d0-42b4-b3cd-a571db110499",
+  "meta": {
+    "instanceId": "03c0cd929bc670b63853658bd4c49061eb9b6724814e23a429713d3e670bcc53"
+  },
+  "nodeGroups": [],
+  "id": "lj1DpjEUeY784Dbz",
+  "tags": []
+}

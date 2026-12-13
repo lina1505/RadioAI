@@ -1,0 +1,8 @@
+# Installer PyTorch CPU selon votre système avant ce fichier si nécessaire.
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+python-multipart>=0.0.9
+numpy>=1.24
+Pillow>=10
+# radioai_core.py (poids XRV PadChest) nécessite aussi torch et torchxrayvision
+# Installer dans le même environnement Python : torch, torchvision, torchxrayvision

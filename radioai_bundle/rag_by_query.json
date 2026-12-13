@@ -1,0 +1,367 @@
+{
+  "Chest radiograph demonstrating atelectasis.": {
+    "retrieval_method": "MPNet_MedCPT_4phrases_same50",
+    "references": [
+      {
+        "rid": 623,
+        "pid": 3508,
+        "uid": "1053",
+        "section": "findings",
+        "source_quote": "There are scattered of subsegmental atelectasis, decreased from the prior chest radiograph.",
+        "matched_targets": [
+          "atelectasis"
+        ],
+        "candidate_terms_auto_unverified": [
+          "atelectasis"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      },
+      {
+        "rid": 1536,
+        "pid": 8666,
+        "uid": "2577",
+        "section": "findings",
+        "source_quote": "There are opacities, atelectasis versus airspace disease.",
+        "matched_targets": [
+          "atelectasis"
+        ],
+        "candidate_terms_auto_unverified": [
+          "atelectasis"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      },
+      {
+        "rid": 2239,
+        "pid": 12613,
+        "uid": "3799",
+        "section": "impression",
+        "source_quote": "Minimal subsegmental atelectasis in the left base, seen on the lateral film, otherwise lungs are clear.",
+        "matched_targets": [
+          "atelectasis"
+        ],
+        "candidate_terms_auto_unverified": [
+          "atelectasis"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      }
+    ]
+  },
+  "Chest radiograph demonstrating cardiomegaly and atelectasis.": {
+    "retrieval_method": "MPNet_MedCPT_4phrases_same50",
+    "references": [
+      {
+        "rid": 370,
+        "pid": 2105,
+        "uid": "612",
+        "section": "findings",
+        "source_quote": "There is stable cardiomegaly, with persistent bibasilar opacities atelectasis and/or infiltrate.",
+        "matched_targets": [
+          "atelectasis",
+          "cardiomegaly"
+        ],
+        "candidate_terms_auto_unverified": [
+          "atelectasis",
+          "cardiomegaly",
+          "infiltrate"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      },
+      {
+        "rid": 1355,
+        "pid": 7645,
+        "uid": "2279",
+        "section": "impression",
+        "source_quote": "Cardiomegaly with mild bibasilar infiltrates versus atelectasis.",
+        "matched_targets": [
+          "atelectasis",
+          "cardiomegaly"
+        ],
+        "candidate_terms_auto_unverified": [
+          "atelectasis",
+          "cardiomegaly",
+          "infiltrate"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      },
+      {
+        "rid": 1235,
+        "pid": 6955,
+        "uid": "2066",
+        "section": "impression",
+        "source_quote": "Mild cardiomegaly, with subsegmental atelectasis in the right lower lobe.",
+        "matched_targets": [
+          "atelectasis",
+          "cardiomegaly"
+        ],
+        "candidate_terms_auto_unverified": [
+          "atelectasis",
+          "cardiomegaly"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      }
+    ]
+  },
+  "Chest radiograph demonstrating cardiomegaly and pulmonary opacity and atelectasis.": {
+    "retrieval_method": "MPNet_MedCPT_4phrases_same50",
+    "references": [
+      {
+        "rid": 370,
+        "pid": 2105,
+        "uid": "612",
+        "section": "findings",
+        "source_quote": "There is stable cardiomegaly, with persistent bibasilar opacities atelectasis and/or infiltrate.",
+        "matched_targets": [
+          "atelectasis",
+          "cardiomegaly",
+          "opacity"
+        ],
+        "candidate_terms_auto_unverified": [
+          "atelectasis",
+          "cardiomegaly",
+          "infiltrate",
+          "opacity"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      },
+      {
+        "rid": 2294,
+        "pid": 12905,
+        "uid": "3907",
+        "section": "impression",
+        "source_quote": "Low lung volumes with mild cardiomegaly and scattered right basilar subsegmental atelectasis and scattered retrocardiac airspace opacities.",
+        "matched_targets": [
+          "atelectasis",
+          "cardiomegaly",
+          "opacity"
+        ],
+        "candidate_terms_auto_unverified": [
+          "atelectasis",
+          "cardiomegaly",
+          "opacity"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      },
+      {
+        "rid": 1235,
+        "pid": 6955,
+        "uid": "2066",
+        "section": "impression",
+        "source_quote": "Mild cardiomegaly, with subsegmental atelectasis in the right lower lobe.",
+        "matched_targets": [
+          "atelectasis",
+          "cardiomegaly"
+        ],
+        "candidate_terms_auto_unverified": [
+          "atelectasis",
+          "cardiomegaly"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      }
+    ]
+  },
+  "Chest radiograph demonstrating cardiomegaly and pulmonary opacity.": {
+    "retrieval_method": "MPNet_MedCPT_4phrases_same50",
+    "references": [
+      {
+        "rid": 370,
+        "pid": 2105,
+        "uid": "612",
+        "section": "findings",
+        "source_quote": "There is stable cardiomegaly, with persistent bibasilar opacities atelectasis and/or infiltrate.",
+        "matched_targets": [
+          "cardiomegaly",
+          "opacity"
+        ],
+        "candidate_terms_auto_unverified": [
+          "cardiomegaly",
+          "infiltrate",
+          "opacity"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      },
+      {
+        "rid": 96,
+        "pid": 549,
+        "uid": "177",
+        "section": "impression",
+        "source_quote": "Cardiomegaly with bilateral interstitial opacities.",
+        "matched_targets": [
+          "cardiomegaly",
+          "opacity"
+        ],
+        "candidate_terms_auto_unverified": [
+          "cardiomegaly",
+          "opacity"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      },
+      {
+        "rid": 111,
+        "pid": 631,
+        "uid": "202",
+        "section": "impression",
+        "source_quote": "Cardiomegaly with central vascular congestion and increased interstitial opacities suggesting mild interstitial pulmonary edema.",
+        "matched_targets": [
+          "cardiomegaly",
+          "opacity"
+        ],
+        "candidate_terms_auto_unverified": [
+          "cardiomegaly",
+          "opacity"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      }
+    ]
+  },
+  "Chest radiograph demonstrating cardiomegaly.": {
+    "retrieval_method": "MPNet_MedCPT_4phrases_same50",
+    "references": [
+      {
+        "rid": 1073,
+        "pid": 6058,
+        "uid": "1795",
+        "section": "impression",
+        "source_quote": "Cardiomegaly without radiographic evidence of heart failure.",
+        "matched_targets": [
+          "cardiomegaly"
+        ],
+        "candidate_terms_auto_unverified": [
+          "cardiomegaly"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      },
+      {
+        "rid": 1041,
+        "pid": 5890,
+        "uid": "1742",
+        "section": "impression",
+        "source_quote": "Cardiomegaly, no acute pulmonary findings",
+        "matched_targets": [
+          "cardiomegaly"
+        ],
+        "candidate_terms_auto_unverified": [
+          "cardiomegaly"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      },
+      {
+        "rid": 1864,
+        "pid": 10530,
+        "uid": "3155",
+        "section": "impression",
+        "source_quote": "Cardiomegaly, no acute pulmonary findings",
+        "matched_targets": [
+          "cardiomegaly"
+        ],
+        "candidate_terms_auto_unverified": [
+          "cardiomegaly"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      }
+    ]
+  },
+  "Chest radiograph demonstrating pulmonary opacity and atelectasis.": {
+    "retrieval_method": "MPNet_MedCPT_4phrases_same50",
+    "references": [
+      {
+        "rid": 18,
+        "pid": 119,
+        "uid": "28",
+        "section": "impression",
+        "source_quote": "Multifocal scattered bibasilar patchy and pulmonary opacities again noted, most consistent with atelectasis/infiltrate.",
+        "matched_targets": [
+          "atelectasis",
+          "opacity"
+        ],
+        "candidate_terms_auto_unverified": [
+          "atelectasis",
+          "infiltrate",
+          "opacity"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      },
+      {
+        "rid": 1807,
+        "pid": 10198,
+        "uid": "3058",
+        "section": "impression",
+        "source_quote": "Left mid lung opacity noted, most compatible with atelectasis versus infiltrate.",
+        "matched_targets": [
+          "atelectasis",
+          "opacity"
+        ],
+        "candidate_terms_auto_unverified": [
+          "atelectasis",
+          "infiltrate",
+          "opacity"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      },
+      {
+        "rid": 807,
+        "pid": 4570,
+        "uid": "1360",
+        "section": "findings",
+        "source_quote": "There are opacities within both lung bases, representing atelectasis.",
+        "matched_targets": [
+          "atelectasis",
+          "opacity"
+        ],
+        "candidate_terms_auto_unverified": [
+          "atelectasis",
+          "opacity"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      }
+    ]
+  },
+  "Chest radiograph demonstrating pulmonary opacity.": {
+    "retrieval_method": "MPNet_MedCPT_4phrases_same50",
+    "references": [
+      {
+        "rid": 18,
+        "pid": 119,
+        "uid": "28",
+        "section": "impression",
+        "source_quote": "Multifocal scattered bibasilar patchy and pulmonary opacities again noted, most consistent with atelectasis/infiltrate.",
+        "matched_targets": [
+          "opacity"
+        ],
+        "candidate_terms_auto_unverified": [
+          "infiltrate",
+          "opacity"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      },
+      {
+        "rid": 2246,
+        "pid": 12651,
+        "uid": "3813",
+        "section": "findings",
+        "source_quote": "There is opacity left lung base may represent atelectasis or early infiltrate.",
+        "matched_targets": [
+          "opacity"
+        ],
+        "candidate_terms_auto_unverified": [
+          "infiltrate",
+          "opacity"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      },
+      {
+        "rid": 1318,
+        "pid": 7430,
+        "uid": "2218",
+        "section": "findings",
+        "source_quote": "The opacity at the left lung base appears stable from prior exam.",
+        "matched_targets": [
+          "opacity"
+        ],
+        "candidate_terms_auto_unverified": [
+          "opacity"
+        ],
+        "evidence_status": "HISTORICAL_ONLY"
+      }
+    ]
+  }
+}
